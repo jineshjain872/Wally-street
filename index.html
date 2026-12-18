@@ -683,6 +683,27 @@ nav button{display:flex;align-items:center;gap:12px;text-align:left;font-size:16
 #pn{grid-template-columns:1fr 1fr}#pn .cw svg{height:230px}.tape{font-size:15px}
 #dev .pic{max-width:640px;display:block;margin-left:auto;margin-right:auto}#dev .cl{columns:2}nav button{flex:0 0 auto}
 }
+
+/* Button accent palette: green, pink, blue and orange */
+:root{--button-green:#34d399;--button-pink:#eb6f8e;--button-blue:#60a5fa;--button-orange:#f59e0b}
+/* Main action buttons */
+.btn:not(:disabled){background:linear-gradient(180deg,color-mix(in srgb,var(--button-green) 82%,#fff),var(--button-green));box-shadow:0 4px 0 color-mix(in srgb,var(--button-green) 72%,#000)}
+.btn:active:not(:disabled){box-shadow:0 1px 0 color-mix(in srgb,var(--button-green) 72%,#000)}
+/* Lesson answers: selected blue, correct green, incorrect pink */
+.opt.sel{border-color:var(--button-blue);background:color-mix(in srgb,var(--button-blue) 14%,var(--card))}
+.opt.ok{border-color:var(--button-green);background:color-mix(in srgb,var(--button-green) 18%,var(--card))}
+.opt.no{border-color:var(--button-pink);background:color-mix(in srgb,var(--button-pink) 16%,var(--card))}
+.ft.ok{background:color-mix(in srgb,var(--button-green) 18%,var(--bg))}
+.ft.no{background:color-mix(in srgb,var(--button-pink) 16%,var(--bg))}
+.node.done{--c:var(--button-orange);--d:#bd7200;color:#3b2400}
+.chip[aria-pressed=true]{background:var(--button-blue);border-color:#347bc9;color:#fff}
+.gt button.on{background:var(--button-blue);color:#fff}
+/* Practice-trading action buttons */
+#prac .bb{background:var(--button-green);color:#06281a}
+#prac .sb{background:none;color:var(--button-pink);border-color:var(--button-pink)}
+#prac .qc{background:none;color:var(--button-blue);border-color:var(--button-blue)}
+#prac .tl.on{border-left-color:var(--button-orange)}
+#prac .cd.act{border-color:var(--button-orange)}
 </style></head><body>
 <a class="skip" id="skipl" href="#main">Skip to main content</a>
 <div id="app">
